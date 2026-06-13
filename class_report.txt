@@ -1,0 +1,19 @@
+Student Grading System Report
+=============================
+
+Total students: 4
+Overall class average: 73.83
+Students passed: 4
+Students failed: 0
+
+Top-performing student:
+ID: 1
+Name: Umu Hawa Barrie
+Average: 86.33
+Grade: A
+
+All student records:
+1 - Umu Hawa Barrie - Average: 86.33, Grade: A, Status: Pass
+2 - Steven Daniel - Average: 65.00, Grade: C, Status: Pass
+3 - Adama Pessima - Average: 80.67, Grade: A, Status: Pass
+4 - Hannah Tucker - Average: 63.33, Grade: C, Status: Pass

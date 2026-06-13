@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "name": "Umu Hawa Barrie",
+        "mathematics": 92.0,
+        "english": 79.0,
+        "science": 88.0,
+        "total": 259.0,
+        "average": 86.33,
+        "grade": "A",
+        "status": "Pass"
+    },
+    {
+        "id": 2,
+        "name": "Steven Daniel",
+        "mathematics": 53.0,
+        "english": 97.0,
+        "science": 45.0,
+        "total": 195.0,
+        "average": 65.0,
+        "grade": "C",
+        "status": "Pass"
+    },
+    {
+        "id": 3,
+        "name": "Adama Pessima",
+        "mathematics": 69.0,
+        "english": 89.0,
+        "science": 84.0,
+        "total": 242.0,
+        "average": 80.67,
+        "grade": "A",
+        "status": "Pass"
+    },
+    {
+        "id": 4,
+        "name": "Hannah Tucker",
+        "mathematics": 54.0,
+        "english": 36.0,
+        "science": 100.0,
+        "total": 190.0,
+        "average": 63.33,
+        "grade": "C",
+        "status": "Pass"
+    }
+]
